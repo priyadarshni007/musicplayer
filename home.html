@@ -1,0 +1,31 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Home | Music Player</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body class="home-bg">
+
+<header>
+    <h2>🎧 Musicfy Player</h2>
+</header>
+
+<div class="player-card">
+    <div class="cover">🎵</div>
+
+    <h3 id="songTitle">Song Name</h3>
+
+    <audio id="audio"></audio>
+
+    <input type="range" id="progress" value="0">
+
+    <div class="controls">
+        <button onclick="prevSong()">⏮</button>
+        <button class="play" onclick="playPause()">▶</button>
+        <button onclick="nextSong()">⏭</button>
+    </div>
+</div>
+
+<script src="script.js"></script>
+</body>
+</html>
